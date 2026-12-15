@@ -1,0 +1,108 @@
+{
+  "source_commit": "9887d1d",
+  "target": "Bedrock Android 1.21.111 arm64-v8a",
+  "sha256": "65b9a43178a8b2cde19b6e000613b1453f8f2ea964b094faaf6e206ef041fed1",
+  "functions": {
+    "CreateClose": {
+      "rva": "0x9c1c4e0",
+      "bytes": "fd7bbda9f50b00f9fd030091f44f02a9695503d0f30308aa"
+    },
+    "CreateCommand": {
+      "rva": "0x9c1da20",
+      "bytes": "fd7bbda9f50b00f9fd030091f44f02a9695503b0f30308aa"
+    },
+    "StackCopy": {
+      "rva": "0xd3dfe40",
+      "bytes": "fd7bbda9f50b00f9fd030091f44f02a9f50301aaf30300aa"
+    },
+    "StackDestroy": {
+      "rva": "0x50acdb0",
+      "bytes": "ffc300d1fd7b01a9fd430091f44f02a954d03bd529a90590"
+    },
+    "StackSetCount": {
+      "rva": "0xd3e3ec4",
+      "bytes": "ffc301d1fd7b04a9fd030191f65705a9f44f06a956d03bd5"
+    },
+    "StackSetUserData": {
+      "rva": "0xd3db388",
+      "bytes": "ff8305d1fd7b11a9fd430491fc9300f9f85f13a9f65714a9"
+    },
+    "Allocate": {
+      "rva": "0xfe12310",
+      "bytes": "b03e00f011b246f91082359120021fd6b03e00f011b646f9"
+    },
+    "NewCompound": {
+      "rva": "0x9cd2c38",
+      "bytes": "a82903d0e90300aa080132911f0c00f93f0d01f8082400a9"
+    },
+    "NewList": {
+      "rva": "0x9cd9428",
+      "bytes": "682903f01f7c01a908813c911f800039087c00a9c0035fd6"
+    },
+    "PutTag": {
+      "rva": "0x9cd3a14",
+      "bytes": "ff8301d1fd7b01a9fd430091f91300f9f85f03a9f65704a9"
+    },
+    "ListAdd": {
+      "rva": "0x9cdb05c",
+      "bytes": "fd7bbea9f44f01a9fd030091f30300aa200040f9f40301aa"
+    },
+    "TagEquals": {
+      "rva": "0x9cd65cc",
+      "bytes": "ff4302d1fd7b03a9fdc30091fc6f04a9fa6705a9f85f06a9"
+    },
+    "AddAction": {
+      "rva": "0xd4566f0",
+      "bytes": "fd7bbaa9fc6f01a9fd030091fa6702a9f85f03a9f65704a9"
+    },
+    "SendTransaction": {
+      "rva": "0x6bf3a80",
+      "bytes": "ffc300d1fd7b01a9fd430091f44f02a954d03bd5f30300aa"
+    },
+    "DestroyAction": {
+      "rva": "0x58b50c8",
+      "bytes": "ffc301d1fd7b03a9fdc30091f85f04a9f65705a9f44f06a9"
+    },
+    "DestroyTransaction": {
+      "rva": "0x932ad80",
+      "bytes": "fd7bbca9f70b00f9fd030091f65702a9f44f03a9f30300aa"
+    },
+    "BuildDescriptor": {
+      "rva": "0xd3f4ddc",
+      "bytes": "ff0302d1fd7b02a9fd830091fb1b00f9fa6704a9f85f05a9"
+    },
+    "StackIsNull": {
+      "rva": "0xd3e3d80",
+      "bytes": "fd7bbea9f30b00f9fd030091088c4039c8030034f30300aa"
+    },
+    "BuildBlock": {
+      "rva": "0xccc22a4",
+      "bytes": "ff8304d1fd7b0da9fd430391fc670ea9f85f0fa9f65710a9"
+    }
+  },
+  "layouts": {
+    "ItemStack": 152,
+    "InventoryAction": 480,
+    "InventoryTransaction": 64,
+    "ContainerOpen.id": 48,
+    "ContainerOpen.type": 49,
+    "ContainerOpen.pos": 52,
+    "ContainerClose.id": 44,
+    "ContainerClose.type": 45,
+    "ContainerClose.serverInitiated": 46,
+    "InventoryContent.id": 44,
+    "Text.message": 72
+  },
+  "vtable_links": {
+    "0x10200af8": "0x9c63a30",
+    "0x10200c18": "0x9c63b48",
+    "0x10200dc8": "0x9c63c38",
+    "0x101fd108": "0x9c54b6c",
+    "0x10201358": "0x9c646d0",
+    "0x101ff538": "0x9c5f43c",
+    "0x10207a00": "0x9c871d4",
+    "0x10207a10": "0x9c874c4",
+    "0x10399680": "0xcdfb1ac",
+    "0x10208cb8": "0x9cd65cc"
+  }
+}

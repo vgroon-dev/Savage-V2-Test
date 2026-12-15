@@ -1,0 +1,24 @@
+# Whitelist: only source, docs and tools are tracked
+/*
+!/.gitignore
+!/Apollon_Client_ImGui/
+!/docs/
+!/tools/
+!/.github/
+
+# Build outputs inside the source tree
+Apollon_Client_ImGui/app/build/
+Apollon_Client_ImGui/app/src/main/obj/
+Apollon_Client_ImGui/app/src/main/libs/
+.gradle/
+local.properties
+*.so
+*.o
+*.apk
+*.idsig
+*.keystore
+*.jks
+
+# Python bytecode
+__pycache__/
+*.pyc
